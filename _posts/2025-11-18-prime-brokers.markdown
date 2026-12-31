@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Prime Brokerage and Why It Matters"
+title:  "Why Prime Brokerage is a Business"
 date:   2025-11-19
 topic: finance
 ---
